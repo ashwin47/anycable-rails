@@ -2,6 +2,10 @@
 
 ## main
 
+- Fix unsubscribing with Rails 8.2, which keeps a list of callbacks for each stream. ([@ashwin47][])
+
+  Every unsubscribe failed with `undefined method 'each' for true`, so clients kept their streams and presence.
+
 ## 1.6.4 (2026-12-21)
 
 - Reject strings and symbols that parse as Global IDs when serializing objects,
